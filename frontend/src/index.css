@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f5f6fb;
+    background-image:
+      radial-gradient(60rem 30rem at 100% -10%, rgba(99, 102, 241, 0.08), transparent 60%),
+      radial-gradient(50rem 28rem at -10% 110%, rgba(16, 185, 129, 0.06), transparent 60%);
+    background-attachment: fixed;
+    color: #0f172a;
+  }
+  ::selection {
+    background: #c7d2fe;
+  }
+  input[type='text'],
+  input[type='search'],
+  input[type='email'],
+  select,
+  textarea {
+    @apply rounded-lg border-slate-200 bg-white transition-shadow;
+  }
+  input:focus,
+  select:focus,
+  textarea:focus {
+    @apply outline-none ring-2 ring-teal-500/30 border-teal-400;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+}
+
+.card-surface {
+  @apply bg-white/90 border border-slate-200/70 rounded-2xl shadow-card transition-all duration-200 animate-fade-up;
+}
+
+.card-surface:hover {
+  @apply shadow-card-hover;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-white bg-gradient-to-br from-teal-500 to-teal-700 shadow-glow hover:brightness-110 active:brightness-95 disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 focus-visible:ring-offset-2;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-slate-700 bg-white border border-slate-200 shadow-sm hover:bg-slate-50 hover:border-slate-300 active:bg-slate-100 disabled:opacity-50 disabled:cursor-not-allowed transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/30;
+}
+
+.recharts-default-tooltip {
+  border-radius: 12px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.25) !important;
+}

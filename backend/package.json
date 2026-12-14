@@ -1,0 +1,9 @@
+{
+  "name": "spamshield-backend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node -e \"const {spawn}=require('child_process'),p=require('path');const r=p.resolve('..');spawn(p.join(r,'.venv','Scripts','python.exe'),['-m','uvicorn','backend.main:app','--reload','--port','8000'],{cwd:r,stdio:'inherit'}).on('exit',c=>process.exit(c??0));\"",
+    "start": "node -e \"const {spawn}=require('child_process'),p=require('path');const r=p.resolve('..');spawn(p.join(r,'.venv','Scripts','python.exe'),['-m','uvicorn','backend.main:app','--port','8000'],{cwd:r,stdio:'inherit'}).on('exit',c=>process.exit(c??0));\""
+  }
+}

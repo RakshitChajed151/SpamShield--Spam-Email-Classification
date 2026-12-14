@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# ML artifacts & generated files
+backend/saved_models/*.joblib
+backend/saved_models/*.json
+backend/reports/*.pdf
+backend/reports/*.csv
+backend/reports/*.json
+backend/reports/*.png
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
